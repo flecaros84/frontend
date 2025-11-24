@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Mantiene el padding normal cuando hay navbar */
+body {
+  padding-top: 150px; /* o el valor que usabas antes, puede ser 100px o 120px */
+}
+
+/* Quita el espacio cuando no hay navbar (modo admin) */
+body.no-navbar-padding {
+  padding-top: 0 !important;
+}
